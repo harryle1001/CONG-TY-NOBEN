@@ -141,3 +141,9 @@ Phiên điều phối: Giám đốc kinh doanh Dream Labs (session_012QLWn8J7kt2
 - Code web bình thường; commit mới nhất b08eaa95 (gỡ email chủ studio khỏi menu/chân trang, phiên khác).
 - Cần chủ studio: đăng nhập nhà đăng ký tên miền kiểm tra trạng thái/hạn/hồ sơ. Tạm thời có thể gỡ CNAME để web chạy ở địa chỉ github.io (chờ duyệt, chưa làm).
 - MXH vẫn tạm dừng. Không giao phiên mới.
+
+## 2026-11-29 (sáng, 07:40 VN)
+- dreamlabs.vn ĐÃ HOẠT ĐỘNG LẠI: trang chủ, blog, /en/, /ja/, bảng giá, sitemap 200; tools/ 404; không tràn ngang 390/1440px. Lỗi console duy nhất là tài nguyên bên thứ ba bị proxy máy kiểm tra chặn (không phải lỗi web).
+- Code web không đổi từ 28/11 (mới nhất b08eaa95). Phiên con: không có phiên đang chạy.
+- Nên: chủ studio vẫn kiểm tra hồ sơ/hạn tên miền tại nhà đăng ký để tránh bị ngừng lại.
+- MXH vẫn tạm dừng (không soạn nháp, không lên lịch, không đăng). Không giao phiên mới.
