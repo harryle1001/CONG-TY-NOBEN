@@ -153,3 +153,10 @@ Phiên điều phối: Giám đốc kinh doanh Dream Labs (session_012QLWn8J7kt2
 - Hôm qua (phiên khác) repo web thêm CLAUDE.md, .claude/skills, hook cloud. PHÁT HIỆN: dreamlabs.vn/CLAUDE.md và /README.md được phát hành công khai, CLAUDE.md ghi rõ quy tắc tỷ lệ thiết kế bí mật. ĐÃ SỬA: _config.yml loại CLAUDE.md, README.md, build.js, package*.json (commit eac9b7d1 trên main) → nay 404.
 - Còn tồn: repo GitHub công khai vẫn đọc được CLAUDE.md và .claude/skills/dreamlabs-web/SKILL.md (có nhắc quy tắc). Chờ chủ studio quyết: đổi chữ trung tính, hay để repo riêng tư.
 - MXH vẫn tạm dừng. Không giao phiên mới.
+
+## 2026-12-01 (sáng, 07:40 VN)
+- Hôm qua (phiên khác, web main): 7 video mẫu mới từ cảnh quay thật, demo thay ảnh thật, thêm mẫu sản phẩm xoay 360° dựng 3D (tai nghe, chai nước hoa…).
+- PHÁT HIỆN: mô tả một mẫu motion (VI/EN/JA) ghi "chuyển cảnh theo nhịp tỷ lệ vàng" → lộ bí mật thiết kế. ĐÃ SỬA cụm từ trung tính, build lại, kiểm tra local 390/1440 không tràn, không lỗi mới; đẩy main 77e2fb74; web live đã sạch.
+- Web live: trang chủ, /en/, /ja/, /lab/, bảng giá, sitemap 200; tools/ và CLAUDE.md 404.
+- Còn tồn (chờ chủ studio): repo GitHub công khai vẫn đọc được CLAUDE.md, .claude/skills/dreamlabs-web/SKILL.md có nhắc quy tắc.
+- MXH vẫn tạm dừng. Không giao phiên mới.
