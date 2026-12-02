@@ -160,3 +160,10 @@ Phiên điều phối: Giám đốc kinh doanh Dream Labs (session_012QLWn8J7kt2
 - Web live: trang chủ, /en/, /ja/, /lab/, bảng giá, sitemap 200; tools/ và CLAUDE.md 404.
 - Còn tồn (chờ chủ studio): repo GitHub công khai vẫn đọc được CLAUDE.md, .claude/skills/dreamlabs-web/SKILL.md có nhắc quy tắc.
 - MXH vẫn tạm dừng. Không giao phiên mới.
+
+## 2026-12-02 (sáng, 07:40 VN)
+- Hôm qua (máy nhà): render lại 14 mẫu xoay 360° bằng GPU (1600px, nhiều sample hơn) + script render_360_gpu.ps1; đã lên web.
+- Web live: trang chủ, blog, /en/, /ja/, /lab/, bảng giá, sitemap 200; tools/ và CLAUDE.md 404; không tràn ngang 390/1440px; quét chữ cấm trên web: sạch.
+- Làm bản so sánh CPU (cloud, bản cũ) và GPU (máy nhà): dreamlab-ops/so-sanh-cpu-gpu.html — GPU nét hơn rõ ở kính, kim loại, cạnh nhỏ.
+- MXH: vẫn tạm dừng đăng. Ảnh bài 7–30 đã thay bằng concept trên web (01/12); bài 7 chờ duyệt, caption 8–30 chờ viết lại sau khi duyệt.
+- Không giao phiên mới.
