@@ -13,3 +13,7 @@
 - Ảnh Tím tách nền bằng `tach-nen-tim.py` (rembg) -> `assets/tim-cutout/`.
 - Dấu `*` = ô ảnh gốc mờ/gộp, cần đối chiếu: PREMIX KHOÁNG NEW, MRIRAL N.08 (bảng A), NB CLEAR FOR FISH, SUPER VIDAL gói 1kg (bảng T).
 - Web: Bảng giá https://claude.ai/artifact/Fad2YjuHP6a2KBKETQCkns · Catalogue Noben https://claude.ai/artifact/9cPgdTUif95GEMCA3xqoQe · Catalogue Tím https://claude.ai/artifact/Tx7dE5pqoDBfTnFBeFQN9q
+
+## Chính sách nền tảng (Shopee, TikTok, Facebook/Instagram) + pháp luật VN
+- [CHINH-SACH-NEN-TANG/HUONG-DAN-AP-DUNG.md](CHINH-SACH-NEN-TANG/HUONG-DAN-AP-DUNG.md): bảng sản phẩm được bán/quảng cáo ở đâu, từ cấm, checklist trước khi đăng (02/12/2026). Văn bản gốc trong `shopee/`, `tiktok/`, `meta/`, `phap-luat-vn/`.
+- [CHINH-SACH-NEN-TANG/video-ngan/HUONG-DAN-VIDEO-NGAN-KIEM-TIEN.md](CHINH-SACH-NEN-TANG/video-ngan/HUONG-DAN-VIDEO-NGAN-KIEM-TIEN.md): luật Reels / TikTok / YouTube Shorts + điều kiện bật kiếm tiền ở VN, checklist trước khi đăng video (02/12/2026).

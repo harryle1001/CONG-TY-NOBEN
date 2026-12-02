@@ -1,1 +1,7 @@
-["obsidian-git"]
+[
+  "obsidian-git",
+  "copilot",
+  "obsidian-style-settings",
+  "git-vault-sync",
+  "git-obsi-sync"
+]

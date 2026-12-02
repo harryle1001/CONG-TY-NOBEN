@@ -35,7 +35,8 @@ TIM_DATA = json.loads((TIM / 'nhan/san-pham.json').read_text())
 # ---------- khớp giá ----------
 ALIAS = {'PROTICBEST': ['PROBITICBEST'], 'MIRALN8': ['MRIRALN08'], 'BETA13': ['BETA1316GLUCAN'],
          'HEPATIC': ['HEPATICSHRIMP'], 'HUFA': ['HUFASHRIMP'], 'NBSORBITOLB12': ['NBSORBITOLB12SHRIMP'],
-         'G7': ['G7THAODUOC'], 'BENXID3000': ['BENXID3000'], 'BENBKC': ['BENBKC80']}
+         'G7': ['G7THAODUOC'], 'BENXID3000': ['BENXID3000'], 'BENBKC': ['BENBKC80'],
+         'PROZYM': ['PROZYME'], 'SUPERCUTALGA': ['SUPERCUTALGAE']}   # ten CSDL khac ten bang gia
 UU_TIEN = ['A', 'T', 'B']   # Bảng giá Noben 2026 > Bảng giá tôm 02-03 > Báo giá (B)
 IDX = {}
 for b in GIA['bang']:

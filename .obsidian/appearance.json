@@ -1,0 +1,7 @@
+{
+  "showRibbon": true,
+  "theme": "obsidian",
+  "enabledCssSnippets": [
+    "graph-glow"
+  ]
+}

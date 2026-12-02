@@ -1,0 +1,148 @@
+Nguồn: https://support.google.com/youtube/answer/7101720?hl=en — truy cập 2026-12-02
+
+> Bản sao nguyên văn (tiếng Anh) phần nội dung chính của trang, lấy tự động; liên kết/ảnh có thể bị lược. Luôn đối chiếu trang gốc trước khi dựa vào.
+
+# YouTube Partner Program availability
+
+**March 10, 2022**: Given the recent suspension of Google advertising systems in Russia, we’ll be pausing the creation of new Russian accounts on AdSense, AdMob and Google Ad Manager. Additionally, we will pause ads on Google properties and networks globally for advertisers based in Russia. As a result, creators in Russia won’t be able to complete new YPP sign-ups at this time.
+
+You can sign up for the [YouTube Partner Program](/youtube/answer/72851) in the following areas:
+
+- Algeria
+- American Samoa
+- Anguilla
+- Argentina
+- Armenia
+- Aruba
+- Azerbaijan
+- Australia
+- Austria
+- Bahrain
+- Bangladesh
+- Bermuda
+- Belgium
+- Bolivia
+- Bosnia and Herzegovina
+- Brazil
+- British Indian Ocean Territory
+- British Virgin Islands
+- Bulgaria
+- Cambodia
+- Canada
+- Cayman Islands
+- Chile
+- Colombia
+- Costa Rica
+- Croatia
+- Cyprus
+- Czech Republic
+- Denmark
+- Dominican Republic
+- Ecuador
+- Egypt
+- El Salvador
+- Estonia
+- Falkland Islands (Malvinas)
+- Faroe Islands
+- Finland
+- France
+- French Guiana
+- French Polynesia
+- Georgia
+- Germany
+- Ghana
+- Gibraltar
+- Greece
+- Greenland
+- Guatemala
+- Guadeloupe
+- Guam
+- Honduras
+- Hong Kong
+- Hungary
+- Iceland
+- India
+- Indonesia
+- Iraq
+- Israel
+- Italy
+- Jamaica
+- Japan
+- Jordan
+- Kazakhstan
+- Kenya
+- Kuwait
+- Laos
+- Latvia
+- Lebanon
+- Libya
+- Liechtenstein
+- Lithuania
+- Luxembourg
+- Macedonia
+- Malaysia
+- Malta
+- Martinique
+- Mayotte
+- Mexico
+- Moldova
+- Montenegro
+- Montserrat
+- Morocco
+- Nepal
+- Netherlands
+- New Caledonia
+- New Zealand
+- Nicaragua
+- Nigeria
+- Norfolk Island
+- Norway
+- Northern Mariana Islands
+- Oman
+- Pakistan
+- Panama
+- Papua New Guinea
+- Paraguay
+- Peru
+- Philippines
+- Poland
+- Portugal
+- Puerto Rico
+- Qatar
+- Republic of Ireland
+- Reunion
+- Romania
+- Saint Helena
+- Saint Pierre and Miquelon
+- Senegal
+- Serbia
+- Singapore
+- Saudi Arabia
+- Slovakia
+- Slovenia
+- South Africa
+- South Korea
+- Spain
+- Sri Lanka
+- Svalbard and Jan Mayen
+- Sweden
+- Switzerland
+- Taiwan
+- Tanzania
+- Thailand
+- Tunisia
+- Turkey
+- Turks and Caicos Islands
+- Uganda
+- Ukraine
+- United Arab Emirates
+- United Kingdom
+- United States
+- U.S. Virgin Islands
+- Uruguay
+- Venezuela
+- Vietnam
+- Wallis and Futuna
+- Western Sahara
+- Yemen
+- Zimbabwe

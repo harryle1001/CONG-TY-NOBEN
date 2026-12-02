@@ -1,0 +1,26 @@
+/* Graph view: deep dark background + glowing nodes (graph-glow) */
+
+.theme-dark .workspace-leaf-content[data-type="graph"] .view-content,
+.theme-dark .workspace-leaf-content[data-type="localgraph"] .view-content {
+  background: radial-gradient(ellipse at center, #121828 0%, #070a12 60%, #030408 100%);
+}
+
+/* Glow: drop-shadow follows the drawn nodes and lines on the canvas */
+.theme-dark .workspace-leaf-content[data-type="graph"] canvas,
+.theme-dark .workspace-leaf-content[data-type="localgraph"] canvas {
+  filter:
+    drop-shadow(0 0 2px rgba(255, 255, 255, 0.55))
+    drop-shadow(0 0 6px rgba(120, 190, 255, 0.45))
+    drop-shadow(0 0 14px rgba(150, 110, 255, 0.25));
+}
+
+/* Default colours used when a node is not in any colour group */
+.theme-dark .graph-view.color-fill { color: #9fd3ff; }
+.theme-dark .graph-view.color-fill-focused { color: #ffffff; }
+.theme-dark .graph-view.color-fill-highlight { color: #ffe27a; }
+.theme-dark .graph-view.color-fill-unresolved { color: #3a4256; }
+.theme-dark .graph-view.color-line { color: #2c3a58; }
+.theme-dark .graph-view.color-line-highlight { color: #7fc4ff; }
+.theme-dark .graph-view.color-text { color: #d8e4ff; }
+.theme-dark .graph-view.color-circle { color: #7fc4ff; }
+.theme-dark .graph-view.color-arrow { color: #7fc4ff; }
