@@ -1,0 +1,5 @@
+<!doctype html><meta charset=utf-8><body>gui anh...<script>
+const names=location.hash.slice(1).split(',');
+(async()=>{for(const n of names){const b=await (await fetch(n+'.jpg')).arrayBuffer();(window.opener||window.parent).postMessage({n,b},'*',[b]);}
+(window.opener||window.parent).postMessage({done:names.length},'*');document.body.textContent='xong '+names.length;setTimeout(()=>window.close(),800)})();
+</script>
