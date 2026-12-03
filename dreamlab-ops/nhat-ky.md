@@ -167,3 +167,10 @@ Phiên điều phối: Giám đốc kinh doanh Dream Labs (session_012QLWn8J7kt2
 - Làm bản so sánh CPU (cloud, bản cũ) và GPU (máy nhà): dreamlab-ops/so-sanh-cpu-gpu.html — GPU nét hơn rõ ở kính, kim loại, cạnh nhỏ.
 - MXH: vẫn tạm dừng đăng. Ảnh bài 7–30 đã thay bằng concept trên web (01/12); bài 7 chờ duyệt, caption 8–30 chờ viết lại sau khi duyệt.
 - Không giao phiên mới.
+
+## 2026-12-03 (sáng, 07:40 VN) – SỰ CỐ BẢO MẬT ĐÃ SỬA
+- Bản "Tự lưu" từ máy nhà (b11487d6, 02/12 15:43) thêm file .nojekyll + thư mục docs/giam-doc → GitHub Pages bỏ qua _config.yml, phát hành công khai CLAUDE.md, README, .claude/, tools/, build.js và SỔ CHIẾN LƯỢC (chien-luoc.md, tinh-trang.md: mục tiêu Q1, đề xuất kinh doanh) trên dreamlabs.vn ~17 giờ.
+- ĐÃ SỬA (a6d26e41 trên main): xóa .nojekyll, thêm docs/ vào exclude. Kiểm tra lại: các file nội bộ 404; trang chủ, EN, JA, lab, blog, bảng giá, sitemap, CSS/JS, video 200; không tràn 390/1440px.
+- Còn tồn: repo GitHub công khai vẫn đọc được docs/giam-doc và .claude (chờ chủ studio quyết: chuyển repo riêng tư hoặc bỏ docs khỏi repo). Script tự lưu ở máy nhà cần không commit .nojekyll/docs nữa.
+- Hôm qua (phiên khác): 10 phim Concept ngành cao cấp; đổi tên thương hiệu tự đặt thành "Concept <ngành>".
+- MXH vẫn tạm dừng; bài 7 chờ duyệt. Không giao phiên mới.
