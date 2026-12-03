@@ -174,3 +174,4 @@ Phiên điều phối: Giám đốc kinh doanh Dream Labs (session_012QLWn8J7kt2
 - Còn tồn: repo GitHub công khai vẫn đọc được docs/giam-doc và .claude (chờ chủ studio quyết: chuyển repo riêng tư hoặc bỏ docs khỏi repo). Script tự lưu ở máy nhà cần không commit .nojekyll/docs nữa.
 - Hôm qua (phiên khác): 10 phim Concept ngành cao cấp; đổi tên thương hiệu tự đặt thành "Concept <ngành>".
 - MXH vẫn tạm dừng; bài 7 chờ duyệt. Không giao phiên mới.
+- 03/12 chủ studio chọn: tách sổ, giữ repo web công khai. Đã xóa docs/giam-doc khỏi repo web (7b1f8099), .gitignore chặn .nojekyll + docs/, CLAUDE.md/skill/agent đổi chữ trung tính. Lưu ý: repo CONG-TY-NOBEN cũng đang CÔNG KHAI.
