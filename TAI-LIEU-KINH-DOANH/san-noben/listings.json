@@ -1,5 +1,5 @@
 {
- "gia_rule": "NET = giá NET Noben giao Thủy Sản Tím (Thuysantim/nhan/gia-noi-bo.json, SP tương đương); giá sàn = NET x 4; giá lẻ làm tròn xuống đuôi 9.000; sỉ: thùng 16 chai -6%, 32 chai -10%, thùng 30 gói -10% (đơn giá cũng đuôi 9.000)",
+ "gia_rule": "NET = giá NET Noben giao Thủy Sản Tím (Thuysantim/nhan/gia-noi-bo.json, SP tương đương); giá sàn = NET x 4; giá lẻ làm tròn xuống đuôi 9.000; sỉ: thùng 16 chai -6%, 32 chai -10%, thùng 30 gói -10% (đơn giá cũng đuôi 9.000); giá lẻ đuôi nghìn ngẫu nhiên 3/4/6/8; sỉ: thùng 16 chai -6%, 32 chai -10%, thùng 30 gói -10% (đơn giá cũng đuôi 3/4/6/8)",
  "chan_trang": "Sản phẩm dùng trong nuôi trồng thủy sản. Sản phẩm của Công ty TNHH No Ben, 228/9 Nguyễn Thị Lắng, Ấp Phú Lợi A, Xã Củ Chi, TP.HCM. Bảo quản nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em, đậy kín sau khi dùng.",
  "items": [
   {
@@ -8,7 +8,7 @@
    "quy_cach": "Chai 1 lít",
    "ma_so": "02-020760",
    "net": 90000,
-   "gia": 359000,
+   "gia": 368000,
    "kg": 1.15,
    "kich_thuoc": [
     10,
@@ -33,20 +33,20 @@
     {
      "ten": "Lẻ 1 chai",
      "so": 1,
-     "don_gia": 359000,
-     "thanh_tien": 359000
+     "don_gia": 368000,
+     "thanh_tien": 368000
     },
     {
      "ten": "Thùng 16 chai",
      "so": 16,
-     "don_gia": 329000,
-     "thanh_tien": 5264000
+     "don_gia": 333000,
+     "thanh_tien": 5328000
     },
     {
      "ten": "2 thùng 32 chai",
      "so": 32,
-     "don_gia": 319000,
-     "thanh_tien": 10208000
+     "don_gia": 326000,
+     "thanh_tien": 10432000
     }
    ]
   },
@@ -56,7 +56,7 @@
    "quy_cach": "Gói 3 kg",
    "ma_so": "02-002251",
    "net": 90000,
-   "gia": 359000,
+   "gia": 363000,
    "kg": 3.1,
    "kich_thuoc": [
     30,
@@ -82,8 +82,8 @@
     {
      "ten": "Lẻ 1 gói",
      "so": 1,
-     "don_gia": 359000,
-     "thanh_tien": 359000
+     "don_gia": 363000,
+     "thanh_tien": 363000
     }
    ]
   },
@@ -93,7 +93,7 @@
    "quy_cach": "Gói 227 g",
    "ma_so": "02-001536",
    "net": 95000,
-   "gia": 379000,
+   "gia": 384000,
    "kg": 0.3,
    "kich_thuoc": [
     16,
@@ -119,14 +119,14 @@
     {
      "ten": "Lẻ 1 gói",
      "so": 1,
-     "don_gia": 379000,
-     "thanh_tien": 379000
+     "don_gia": 384000,
+     "thanh_tien": 384000
     },
     {
      "ten": "Thùng 30 gói",
      "so": 30,
-     "don_gia": 339000,
-     "thanh_tien": 10170000
+     "don_gia": 334000,
+     "thanh_tien": 10020000
     }
    ]
   },
@@ -136,7 +136,7 @@
    "quy_cach": "Gói 227 g",
    "ma_so": "02-001539",
    "net": 95000,
-   "gia": 379000,
+   "gia": 383000,
    "kg": 0.3,
    "kich_thuoc": [
     16,
@@ -161,14 +161,14 @@
     {
      "ten": "Lẻ 1 gói",
      "so": 1,
-     "don_gia": 379000,
-     "thanh_tien": 379000
+     "don_gia": 383000,
+     "thanh_tien": 383000
     },
     {
      "ten": "Thùng 30 gói",
      "so": 30,
-     "don_gia": 339000,
-     "thanh_tien": 10170000
+     "don_gia": 334000,
+     "thanh_tien": 10020000
     }
    ]
   },
@@ -178,7 +178,7 @@
    "quy_cach": "Gói 5 kg",
    "ma_so": "02-026749",
    "net": 45000,
-   "gia": 179000,
+   "gia": 186000,
    "kg": 5.2,
    "kich_thuoc": [
     35,
@@ -205,8 +205,8 @@
     {
      "ten": "Lẻ 1 gói",
      "so": 1,
-     "don_gia": 179000,
-     "thanh_tien": 179000
+     "don_gia": 186000,
+     "thanh_tien": 186000
     }
    ]
   },
@@ -216,7 +216,7 @@
    "quy_cach": "5 kg",
    "ma_so": "02-028279",
    "net": 70000,
-   "gia": 279000,
+   "gia": 284000,
    "kg": 5.4,
    "kich_thuoc": [
     30,
@@ -242,8 +242,8 @@
     {
      "ten": "Lẻ 1 gói",
      "so": 1,
-     "don_gia": 279000,
-     "thanh_tien": 279000
+     "don_gia": 284000,
+     "thanh_tien": 284000
     }
    ]
   },
@@ -253,7 +253,7 @@
    "quy_cach": "500 g",
    "ma_so": "01-028280",
    "net": 65000,
-   "gia": 259000,
+   "gia": 266000,
    "kg": 0.65,
    "kich_thuoc": [
     12,
@@ -277,14 +277,14 @@
     {
      "ten": "Lẻ 1 gói",
      "so": 1,
-     "don_gia": 259000,
-     "thanh_tien": 259000
+     "don_gia": 266000,
+     "thanh_tien": 266000
     },
     {
      "ten": "Thùng 30 gói",
      "so": 30,
-     "don_gia": 229000,
-     "thanh_tien": 6870000
+     "don_gia": 223000,
+     "thanh_tien": 6690000
     }
    ]
   },
@@ -294,7 +294,7 @@
    "quy_cach": "500 g",
    "ma_so": "01-002234",
    "net": 65000,
-   "gia": 259000,
+   "gia": 266000,
    "kg": 0.65,
    "kich_thuoc": [
     13,
@@ -319,14 +319,14 @@
     {
      "ten": "Lẻ 1 gói",
      "so": 1,
-     "don_gia": 259000,
-     "thanh_tien": 259000
+     "don_gia": 266000,
+     "thanh_tien": 266000
     },
     {
      "ten": "Thùng 30 gói",
      "so": 30,
-     "don_gia": 229000,
-     "thanh_tien": 6870000
+     "don_gia": 223000,
+     "thanh_tien": 6690000
     }
    ]
   },
@@ -336,7 +336,7 @@
    "quy_cach": "Chai 1 lít",
    "ma_so": "01-001540",
    "net": 85000,
-   "gia": 339000,
+   "gia": 346000,
    "kg": 1.15,
    "kich_thuoc": [
     9,
@@ -360,20 +360,20 @@
     {
      "ten": "Lẻ 1 chai",
      "so": 1,
-     "don_gia": 339000,
-     "thanh_tien": 339000
+     "don_gia": 346000,
+     "thanh_tien": 346000
     },
     {
      "ten": "Thùng 16 chai",
      "so": 16,
-     "don_gia": 309000,
-     "thanh_tien": 4944000
+     "don_gia": 314000,
+     "thanh_tien": 5024000
     },
     {
      "ten": "2 thùng 32 chai",
      "so": 32,
-     "don_gia": 299000,
-     "thanh_tien": 9568000
+     "don_gia": 308000,
+     "thanh_tien": 9856000
     }
    ]
   },
@@ -383,7 +383,7 @@
    "quy_cach": "Chai 1 lít",
    "ma_so": "01-001544",
    "net": 85000,
-   "gia": 339000,
+   "gia": 343000,
    "kg": 1.15,
    "kich_thuoc": [
     9,
@@ -407,20 +407,20 @@
     {
      "ten": "Lẻ 1 chai",
      "so": 1,
-     "don_gia": 339000,
-     "thanh_tien": 339000
+     "don_gia": 343000,
+     "thanh_tien": 343000
     },
     {
      "ten": "Thùng 16 chai",
      "so": 16,
-     "don_gia": 309000,
-     "thanh_tien": 4944000
+     "don_gia": 318000,
+     "thanh_tien": 5088000
     },
     {
      "ten": "2 thùng 32 chai",
      "so": 32,
-     "don_gia": 299000,
-     "thanh_tien": 9568000
+     "don_gia": 298000,
+     "thanh_tien": 9536000
     }
    ]
   },
@@ -430,7 +430,7 @@
    "quy_cach": "Chai 1 lít",
    "ma_so": "01-002233",
    "net": 80000,
-   "gia": 319000,
+   "gia": 324000,
    "kg": 1.15,
    "kich_thuoc": [
     9,
@@ -456,20 +456,20 @@
     {
      "ten": "Lẻ 1 chai",
      "so": 1,
-     "don_gia": 319000,
-     "thanh_tien": 319000
+     "don_gia": 324000,
+     "thanh_tien": 324000
     },
     {
      "ten": "Thùng 16 chai",
      "so": 16,
-     "don_gia": 289000,
-     "thanh_tien": 4624000
+     "don_gia": 293000,
+     "thanh_tien": 4688000
     },
     {
      "ten": "2 thùng 32 chai",
      "so": 32,
-     "don_gia": 279000,
-     "thanh_tien": 8928000
+     "don_gia": 286000,
+     "thanh_tien": 9152000
     }
    ]
   },
@@ -479,7 +479,7 @@
    "quy_cach": "Chai 1 lít",
    "ma_so": "02-008940",
    "net": 120000,
-   "gia": 479000,
+   "gia": 486000,
    "kg": 1.15,
    "kich_thuoc": [
     9,
@@ -504,20 +504,20 @@
     {
      "ten": "Lẻ 1 chai",
      "so": 1,
-     "don_gia": 479000,
-     "thanh_tien": 479000
+     "don_gia": 486000,
+     "thanh_tien": 486000
     },
     {
      "ten": "Thùng 16 chai",
      "so": 16,
-     "don_gia": 449000,
-     "thanh_tien": 7184000
+     "don_gia": 444000,
+     "thanh_tien": 7104000
     },
     {
      "ten": "2 thùng 32 chai",
      "so": 32,
-     "don_gia": 429000,
-     "thanh_tien": 13728000
+     "don_gia": 428000,
+     "thanh_tien": 13696000
     }
    ]
   }
