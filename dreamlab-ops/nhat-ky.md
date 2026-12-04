@@ -175,3 +175,9 @@ Phiên điều phối: Giám đốc kinh doanh Dream Labs (session_012QLWn8J7kt2
 - Hôm qua (phiên khác): 10 phim Concept ngành cao cấp; đổi tên thương hiệu tự đặt thành "Concept <ngành>".
 - MXH vẫn tạm dừng; bài 7 chờ duyệt. Không giao phiên mới.
 - 03/12 chủ studio chọn: tách sổ, giữ repo web công khai. Đã xóa docs/giam-doc khỏi repo web (7b1f8099), .gitignore chặn .nojekyll + docs/, CLAUDE.md/skill/agent đổi chữ trung tính. Lưu ý: repo CONG-TY-NOBEN cũng đang CÔNG KHAI.
+
+## 2026-12-04 (sáng, 07:40 VN)
+- Web live: trang chủ, blog, /en/, /ja/, /lab/, bảng giá, sitemap 200; tools/, CLAUDE.md, sổ giám đốc 404; không tràn 390/1440px; quét chữ cấm (ngoài tools/): sạch. Không có .nojekyll, không có docs/ trên main.
+- Repo web: không commit mới từ 03/12 (máy nhà chưa tự lưu lại).
+- CONG-TY-NOBEN vẫn CÔNG KHAI: chờ chủ studio tự chuyển riêng tư trên điện thoại (proxy chặn đổi cài đặt).
+- MXH tạm dừng; bài 7 chờ duyệt. Không giao phiên mới.
