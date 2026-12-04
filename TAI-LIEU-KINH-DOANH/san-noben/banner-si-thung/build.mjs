@@ -25,16 +25,18 @@ const url = (p) => pathToFileURL(p).href;
 const ICON_D = fs.readFileSync('D:/CLAUDE CODE/thuysannoben/brand/logo/noben-logo-trang.svg', 'utf8').match(/<path[^>]* d="([^"]+)"/)[1];
 const POND = url(`${WEB}/images/minh-hoa/quat-nuoc-giua-ao-1600.webp`);
 const POND2 = url(`${WEB}/images/minh-hoa/ao-tom-nhieu-quat-1600.webp`);
-const cut = (slug) => url(`${WEB}/images/products-cutout/${slug === 'prozym' ? 'prozyme' : slug}.webp`);
-const AR = { 'super-yucca': .59, 'aqua-biotic': .59, aminovit: .59, 'hepaliver-fs': .59, bacpower: .82, prawnzyme: .82, prozym: 1.09, 'pro-aq': .95 };
+// Ảnh 3D sản phẩm với NHÃN MỚI (bộ chuẩn bo-nhan-T/sang/out-chuan): chai 1 lít dán nhãn, túi bạc có sẵn dán decal mặt trước.
+// Dựng: ALPHA=1 node noben3d.js / pouch3d.js (xem README.md cạnh file này) → sp3d/<slug>.png + sp3d/ar.json
+const cut = (slug) => url(path.join(HERE, 'sp3d', slug + '.png'));
+const AR = JSON.parse(fs.readFileSync(path.join(HERE, 'sp3d', 'ar.json'), 'utf8'));
 
 // Chỉ sản phẩm có bậc giá thùng; bỏ BEN IQ (PVP Iodine, cùng nhóm VH-DIO 99 không đưa lên sàn).
 const items = data.items.filter((i) => i.bac_gia.length > 1 && i.slug !== 'ben-iq');
 
 const money = (n) => n.toLocaleString('de-DE');
-const donVi = (i) => (i.quy_cach.startsWith('Chai') ? 'chai' : i.quy_cach === '500 g' ? 'hũ' : 'gói');
+const donVi = (i) => (i.quy_cach.startsWith('Chai') ? 'chai' : 'gói');
 const tenNgan = (i) => i.ten.split(' Noben')[0].trim();
-const quyCach = (i) => (donVi(i) === 'hũ' ? 'Hũ 500 g' : i.quy_cach);
+const quyCach = (i) => (i.quy_cach === '500 g' ? 'Gói 500 g' : i.quy_cach);
 const MOTA = {
   'super-yucca': 'Hấp thu khí độc NH3 trong ao nuôi',
   bacpower: 'Vi sinh Bacillus làm sạch đáy ao',
@@ -56,7 +58,7 @@ const rows = (i) => {
 };
 const maxSave = Math.max(...items.map((i) => rows(i).at(-1).pct));
 const minBy = (f) => money(Math.min(...items.filter(f).map((i) => i.bac_gia.at(-1).don_gia)));
-const tuChai = minBy((i) => donVi(i) === 'chai'), tuHu = minBy((i) => donVi(i) === 'hũ'), tuGoi = minBy((i) => donVi(i) === 'gói');
+const tuChai = minBy((i) => donVi(i) === 'chai'), tuHu = minBy((i) => i.quy_cach === '500 g'), tuGoi = minBy((i) => i.quy_cach === 'Gói 227 g');
 const FOOT = 'Sản phẩm dùng trong nuôi trồng thủy sản';
 
 const F = (w) => url(`${WEB}/fonts/${w}.woff2`);
@@ -116,7 +118,7 @@ const cols = (rs, { lab = 'var(--ivory)', pr = 'var(--goldL)', fl = 16, fp = 42,
   `<div style="display:flex;justify-content:space-around;text-align:center">${rs.map((r) => `<div><div class="sc" style="font-size:${fl}px;letter-spacing:.14em;color:${lab}">${r.lbl}</div><div class="pf ${r.best && !light ? 'foil' : ''}" style="font-size:${r.best ? Math.round(fp * 1.2) : fp}px;${r.best ? (light ? 'color:var(--wine);font-weight:900;box-shadow:inset 0 -6px 0 rgba(201,164,92,.55)' : '') : `color:${pr}`};margin-top:6px;white-space:nowrap">${r.price}<span style="font-family:BV;font-size:${Math.round(fp * .45)}px;font-weight:500"> ₫</span></div>${note ? `<div style="font-size:${fl}px;color:${lab};opacity:.75;margin-top:4px">${r.pct ? `tiết kiệm ${r.pct}%` : 'giá lẻ'}</div>` : ''}</div>`).join('')}</div>`;
 const fromPrices = (lab, fl, fp) => cols([
   { lbl: 'Chai 1 lít từ', price: tuChai, best: true },
-  { lbl: 'Hũ 500 g từ', price: tuHu, best: true },
+  { lbl: 'Gói 500 g từ', price: tuHu, best: true },
   { lbl: 'Gói 227 g từ', price: tuGoi, best: true },
 ], { lab, fl, fp, note: false });
 
@@ -133,12 +135,12 @@ function hero2x1() {
     <div class="pf" style="margin-top:10px;font-size:68px;color:var(--wine)">Ưu đãi giá sỉ</div>
     <div class="pf foil" style="font-size:68px">theo thùng</div>
     <div style="margin:16px 0">${orn(300)}</div>
-    ${menu([{ lbl: 'Chai 1 lít · chỉ từ', price: tuChai, unit: 'chai' }, { lbl: 'Hũ 500 g · chỉ từ', price: tuHu, unit: 'hũ' }, { lbl: 'Gói 227 g · chỉ từ', price: tuGoi, unit: 'gói' }], { fs: 16, fp: 26, gap: 10 })}
+    ${menu([{ lbl: 'Chai 1 lít · chỉ từ', price: tuChai, unit: 'chai' }, { lbl: 'Gói 500 g · chỉ từ', price: tuHu, unit: 'gói' }, { lbl: 'Gói 227 g · chỉ từ', price: tuGoi, unit: 'gói' }], { fs: 16, fp: 26, gap: 10 })}
     <div class="sc" style="margin-top:16px;font-size:13px;color:var(--wine);letter-spacing:.22em">Chọn phân loại thùng khi đặt hàng</div><div style="margin-top:6px;font-size:13px;color:var(--goldD)">${FOOT}</div>
   </div>
   <div class="plinth" style="left:${L + 42}px;width:${W - L - 84}px;bottom:42px;height:42px;background:radial-gradient(closest-side,rgba(0,0,0,.5),transparent)"></div>
   <div class="plinth" style="left:${L + 52}px;width:${W - L - 104}px;bottom:52px;height:26px;border:1.2px solid var(--gold);opacity:.7"></div>
-  ${row(L + (W - L) / 2, 62, [['aminovit', 280, 1], ['super-yucca', 342, 2], ['hepaliver-fs', 280, 1]], -52)}
+  ${row(L + (W - L) / 2, 62, [['aminovit', 290, 1], ['super-yucca', 350, 2], ['hepaliver-fs', 290, 1]], 16)}
   ${seal(136, `left:${L - 68}px;top:42px`)}
   `);
 }
@@ -160,7 +162,7 @@ function heroSquare() {
     <div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(244,236,223,.2),rgba(244,236,223,.9) 70%)"></div>
   </div>
   <div class="plinth" style="left:${ax + 42}px;width:${aw - 84}px;bottom:176px;height:42px;background:radial-gradient(closest-side,rgba(60,20,10,.45),transparent)"></div>
-  ${row(S / 2, 196, [['bacpower', 250, 1], ['aminovit', 330, 2], ['super-yucca', 380, 3], ['hepaliver-fs', 330, 2], ['prozym', 200, 4]], -62)}
+  ${row(S / 2, 196, [['bacpower', 214, 1], ['aminovit', 290, 2], ['super-yucca', 336, 3], ['hepaliver-fs', 290, 2], ['prozym', 228, 1]], 2)}
   <div class="abs" style="left:${ax}px;width:${aw}px;bottom:68px;height:118px;background:var(--wineD);border-top:2px solid var(--gold);padding-top:16px">${fromPrices('var(--ivory)', 13, 32)}</div>
   <div class="sc abs" style="left:0;right:0;bottom:26px;text-align:center;font-size:12px;color:var(--goldL);letter-spacing:.24em">${FOOT}</div>
   ${seal(150, `left:${ax + aw - 110}px;top:${at - 30}px`)}
@@ -180,7 +182,7 @@ function heroVertical() {
   </div>
   <div class="abs" style="left:${(W - d) / 2 - 16}px;top:${cy - d / 2 - 16}px;width:${d + 32}px;height:${d + 32}px;border-radius:50%;border:1.5px solid var(--gold)"></div>
   <div class="abs" style="left:${(W - d) / 2}px;top:${cy - d / 2}px;width:${d}px;height:${d}px;border-radius:50%;background:radial-gradient(circle at 50% 35%,var(--wine),var(--wineD))"></div>
-  ${row(W / 2, H - (cy + d / 2) + 42, [['aminovit', 470, 1], ['super-yucca', 620, 3], ['hepaliver-fs', 470, 1]], -70)}
+  ${row(W / 2, H - (cy + d / 2) + 42, [['aminovit', 500, 1], ['super-yucca', 600, 3], ['hepaliver-fs', 500, 1]], 26)}
   ${seal(200, `left:${W / 2 + d / 2 - 150}px;top:${cy - d / 2 - 40}px`)}
   <div class="abs" style="left:0;right:0;bottom:0;height:${band}px;background:var(--wineD);border-top:2px solid var(--gold);padding:42px 42px 0">
     ${fromPrices('var(--ivory)', 16, 52)}
@@ -283,13 +285,13 @@ function cardTag(i) {
     <div class="abs" style="left:42px;right:42px;bottom:42px;text-align:center;font-size:14px;color:var(--goldD)">${FOOT}<br>Chat với shop để đặt số lượng lớn</div>
   </div>
   ${shadow(300, 400, S - base - 26)}
-  ${imgC(i.slug, 420, 300, base, 2)}
+  ${imgC(i.slug, 600, 300, base, 2)}
   `, 'var(--wineD)');
 }
 
 // E. HUY CHƯƠNG (prozym): ngà 60 · đĩa tròn vang 30 · vòng chữ vàng 10
 function cardMedal(i) {
-  const d = 742, cx = S / 2, cy = 500, r = d / 2, ph = 400, base = S - cy - 200;
+  const d = 742, cx = S / 2, cy = 500, r = d / 2, ph = 500, base = S - cy - 200;
   const ring = `${tenNgan(i)} · GIÁ SỈ THEO THÙNG · NOBEN · `;
   return page(S, S, `
   <div class="abs" style="left:68px;top:68px">${logo(42)}</div>
