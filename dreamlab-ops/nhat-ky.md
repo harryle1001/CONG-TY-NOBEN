@@ -181,3 +181,7 @@ Phiên điều phối: Giám đốc kinh doanh Dream Labs (session_012QLWn8J7kt2
 - Repo web: không commit mới từ 03/12 (máy nhà chưa tự lưu lại).
 - CONG-TY-NOBEN vẫn CÔNG KHAI: chờ chủ studio tự chuyển riêng tư trên điện thoại (proxy chặn đổi cài đặt).
 - MXH tạm dừng; bài 7 chờ duyệt. Không giao phiên mới.
+
+## 2026-12-05 (sáng, 07:40 VN)
+- Web live: trang chính, bảng giá, sitemap 200; tools/, CLAUDE.md, sổ giám đốc 404; không tràn 390/1440px; quét chữ cấm: sạch. Repo web không commit mới.
+- CONG-TY-NOBEN vẫn công khai (chờ chủ studio). vidIQ làm mới credit hôm nay (05/12) nhưng MXH vẫn tạm dừng; bài 7 chờ duyệt. Không giao phiên mới.
