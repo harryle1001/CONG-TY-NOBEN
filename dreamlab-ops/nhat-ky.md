@@ -185,3 +185,9 @@ Phiên điều phối: Giám đốc kinh doanh Dream Labs (session_012QLWn8J7kt2
 ## 2026-12-05 (sáng, 07:40 VN)
 - Web live: trang chính, bảng giá, sitemap 200; tools/, CLAUDE.md, sổ giám đốc 404; không tràn 390/1440px; quét chữ cấm: sạch. Repo web không commit mới.
 - CONG-TY-NOBEN vẫn công khai (chờ chủ studio). vidIQ làm mới credit hôm nay (05/12) nhưng MXH vẫn tạm dừng; bài 7 chờ duyệt. Không giao phiên mới.
+
+## 2026-12-06 (sáng, 07:40 VN)
+- 05/12: cài skill ponytail (2 repo, không hook); giới hạn context 200k trong .claude/settings.json 2 repo; script tools/claude-200k.ps1 cho máy nhà. Biến môi trường cloud: proxy chặn, chủ studio tự đặt trong Settings.
+- Máy nhà (phiên khác): script render tìm Blender ở ổ E: (máy mới).
+- Web live: trang chính, bảng giá, sitemap 200; file nội bộ 404; không tràn 390/1440px; quét chữ cấm: sạch.
+- CONG-TY-NOBEN vẫn công khai. MXH tạm dừng; bài 7 chờ duyệt. Không giao phiên mới.
