@@ -203,3 +203,10 @@ Phiên điều phối: Giám đốc kinh doanh Dream Labs (session_012QLWn8J7kt2
 ## 2026-12-09 (sáng, 07:40 VN)
 - Web live: trang chính, bảng giá, sitemap 200; file nội bộ 404; không tràn 390/1440px; quét chữ cấm: sạch. Repo web không commit mới (3 ngày).
 - CONG-TY-NOBEN vẫn công khai. MXH tạm dừng; bài 7 chờ duyệt. Không giao phiên mới.
+
+## 2026-12-10 (sáng, 07:40 VN)
+- 09/12 (phiên khác, PR #2–#6): giá "Liên hệ" toàn site, nút Zalo trái, WhatsApp + Messenger nổi, link Facebook Page Dream Labs (đã có Page), GTM, llms.txt (link dịch vụ đều 200).
+- Máy mới SEVERLAB tự lưu đưa graphify-out/ (bản đồ mã nguồn, 240 file) lên repo → web phát hành công khai. ĐÃ CHẶN (637b0b74, _config exclude) → 404; trang chính vẫn 200.
+- Web live: không tràn 390/1440px; lỗi console chỉ do GTM bị proxy máy kiểm tra chặn. Quét chữ cấm: sạch.
+- Lưu ý MXH: bài 26 còn ghi giá cụ thể, web nay ghi "Liên hệ" → sửa khi viết lại caption.
+- CONG-TY-NOBEN vẫn công khai. MXH tạm dừng; bài 7 chờ duyệt. Không giao phiên mới.
