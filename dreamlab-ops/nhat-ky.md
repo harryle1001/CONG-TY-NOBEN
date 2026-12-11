@@ -210,3 +210,7 @@ Phiên điều phối: Giám đốc kinh doanh Dream Labs (session_012QLWn8J7kt2
 - Web live: không tràn 390/1440px; lỗi console chỉ do GTM bị proxy máy kiểm tra chặn. Quét chữ cấm: sạch.
 - Lưu ý MXH: bài 26 còn ghi giá cụ thể, web nay ghi "Liên hệ" → sửa khi viết lại caption.
 - CONG-TY-NOBEN vẫn công khai. MXH tạm dừng; bài 7 chờ duyệt. Không giao phiên mới.
+
+## 2026-12-11 (sáng, 07:40 VN)
+- Web live: trang chính, bảng giá, sitemap, llms.txt 200; tools/, CLAUDE.md, sổ, graphify-out 404; không tràn 390/1440px; lỗi console chỉ GTM bị proxy chặn; quét chữ cấm: sạch. Repo web không commit mới ngoài 637b0b74.
+- CONG-TY-NOBEN vẫn công khai. MXH tạm dừng; bài 7 chờ duyệt. Không giao phiên mới.
