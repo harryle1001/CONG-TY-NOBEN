@@ -31,3 +31,13 @@ Bản đầy đủ chạy trên máy (đồ thị kiến thức, công cụ, gi�
 # Lõi code φ (khóa cứng 10/12/2026)
 - Hằng số và thang token dùng chung: `phi.py` (script Python: hồ sơ lô, tài liệu, Jarvis) và `phi.js` (JS). CSS: biến `--phi` trong `jarvis/index.html`, `jarvis-pro/ui/styles.css`.
 - Script mới lấy cỡ chữ, khoảng cách, chia cột 61.8/38.2 từ đây (vd `from phi import split` để chia bề rộng bảng Word), không viết số tùy tiện.
+
+# Quy tắc sửa hồ sơ lô (anh khóa 11/12/2026, áp cho mọi hồ sơ lô về sau)
+- Trình tự liên hoàn: dạng nước làm trước hết, rồi dạng bột. Trong mỗi dạng: mã 01- (thức ăn bổ sung) xong hết rồi mới sang mã 02- (xử lý môi trường). Mỗi đội 1 khối liền, không xen nhóm. Nhóm theo mã số lưu hành.
+- Mỗi sản phẩm (mỗi quy cách đóng gói) làm 1 bộ hồ sơ, gộp cả tháng thành 1 lô. Mốc thời gian: bột 300 kg/30 phút; lô nước 200 lít = 90 phút (các mốc cũ giữ cho lô nhỏ).
+- Số liệu làm tròn, nguyên liệu không số lẻ (gam khi dưới 1 kg; làm tròn 5/10/100 g). Có mẫu lưu thì cỡ lô thêm ,1 (100,1 lít; 20,1 lít; 540,1 kg).
+- Số lượng thực tế = lý thuyết; SL sử dụng = SL nhận; loại bỏ và tái nhập kho = 0; SL nhập kho = SL sản xuất. Máy dập/siu màng/cân ghi số lượng 1.
+- "Sản phẩm trước": lô đầu của mỗi đội để trống, các lô sau ghi tên sản phẩm làm ngay trước. Không có "thùng chứa", ghi "THÙNG SỐ" chỉ số. Xô 10 kg dùng cân 12 kg.
+- Sản phẩm san chiết từ nguyên liệu nhập (BEN COM, PRO-V, AMIN CARE, AMINOVIT): thông tin nguyên liệu và HSD theo COA nhà sản xuất; ngày sản xuất = ngày san chiết. Nguyên liệu BEN COM chỉ ghi "Dịch cá" (tên MISA chờ anh).
+- Quy cách thùng: gói 5 kg 5/thùng, xô 3 kg 6/thùng, xô 10 kg 1/thùng, can 2 L 8/thùng, xô 5 kg không thùng. Mã HQ chưa có thì bỏ trống. Glutaraldehyde 50% = 80% cỡ lô (làm tròn, đơn vị lít).
+- Máy dựng: ho-so-lo/_build/may-dung-ho-so/ (kehoach.py xếp lô, lots.py thông tin sản phẩm, engine.py dựng Word).
