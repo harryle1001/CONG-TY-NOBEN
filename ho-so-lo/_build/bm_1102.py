@@ -29,8 +29,15 @@ def tong(vals):  # cộng các chuỗi "1.900 g" / "58,2 kg" / "40,1 lít"
         v = float(m.group(1).replace(".", "").replace(",", ".")); u = m.group(2)
         if u == "g": v, u = v / 1000, "kg"
         key = (re.sub(r"\s*vừa đủ", "", n), u); t[key] = t.get(key, 0) + v
-    f = lambda v: (f"{v:,.3f}".rstrip("0").rstrip(".")).replace(",", "X").replace(".", ",").replace("X", ".")
-    return [(n, f"{f(v)} {u}") for (n, u), v in t.items()]
+    def fmt(v, u):
+        d = lambda x: f"{x:,.0f}".replace(",", ".")
+        if u == "kg":
+            if v < 10:
+                g = v * 1000; g = int(round(g / (5 if g < 100 else 10 if g < 1000 else 100)) * (5 if g < 100 else 10 if g < 1000 else 100)); return f"{d(g)} g"
+            if v < 100: return (f"{v:.1f}".rstrip("0").rstrip(".")).replace(".", ",") + " kg"
+            return f"{d(v)} kg"
+        return (d(v) if v >= 100 else f"{v:.1f}".rstrip("0").rstrip(".").replace(".", ",")) + " lít"
+    return [(n, fmt(v, u)) for (n, u), v in t.items()]
 NLT = tong([(n, k) for s in SPL for n, k in s["L"]["nl"] if k != "……"])
 # bao bì: gộp theo tên; kích thước theo mẫu đã biết, chưa biết để trống "……" (hỏi anh)
 SIZE = {"Hũ 1KG": "Cao: 145mm Đ/K: 115mm", "Túi PE 1kg": "Cao: 300mm ngang: 210mm", "Túi PE 500g": "Cao: 270mm ngang: 170mm", "Túi 3kg": "Cao: 390mm ngang: 310mm",
