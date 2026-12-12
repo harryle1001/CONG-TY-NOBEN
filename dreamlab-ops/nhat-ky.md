@@ -214,3 +214,8 @@ Phiên điều phối: Giám đốc kinh doanh Dream Labs (session_012QLWn8J7kt2
 ## 2026-12-11 (sáng, 07:40 VN)
 - Web live: trang chính, bảng giá, sitemap, llms.txt 200; tools/, CLAUDE.md, sổ, graphify-out 404; không tràn 390/1440px; lỗi console chỉ GTM bị proxy chặn; quét chữ cấm: sạch. Repo web không commit mới ngoài 637b0b74.
 - CONG-TY-NOBEN vẫn công khai. MXH tạm dừng; bài 7 chờ duyệt. Không giao phiên mới.
+
+## 2026-12-12 (sáng, 07:40 VN)
+- 11/12 SEVERLAB tự lưu: thêm .codex/ (cấu hình Codex), AGENTS.md, các skill thiết kế (113 file). AGENTS.md bị phát hành công khai → ĐÃ CHẶN (_config exclude), nay 404. .codex/ vốn không phát hành (thư mục dấu chấm). Nội dung không lộ quy tắc thiết kế.
+- Web live: trang chính, bảng giá, sitemap, llms.txt 200; file nội bộ 404; không tràn 390/1440px; quét chữ cấm: sạch.
+- CONG-TY-NOBEN vẫn công khai. MXH tạm dừng; bài 7 chờ duyệt. Không giao phiên mới.
