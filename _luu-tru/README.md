@@ -7,3 +7,4 @@ Bản trùng hoặc bản cũ đã có bản mới hơn. Giữ nguyên đường
 - `TCCS-7-SAN-PHAM-MOI-NOBEN.zip`, `TCCS-7SP-WORD.zip`: nén lại nội dung `TCCS-7-SAN-PHAM-MOI/`.
 - `38 TCCS-TA tccs/05.11 BÁO GIÁ_NOBEN.xlsx`: đã có bản "(sửa theo TCCS)".
 - `MẪU PHỤ LỤC BÁO CÁO/file Công Ty Noben Làm/`: bản nháp đầu.
+- `1-PHU LUC BAO CAO 2024-2025 - HOAN CHINH.doc` (ở gốc kho): bản cuối là bản trong `MẪU PHỤ LỤC BÁO CÁO/CLaude Hoan Thien Bao Cao/`.
