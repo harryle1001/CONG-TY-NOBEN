@@ -31,3 +31,8 @@ Bản đầy đủ chạy trên máy (đồ thị kiến thức, công cụ, gi�
 # Lõi code φ (khóa cứng 10/12/2026)
 - Hằng số và thang token dùng chung: `phi.py` (script Python: hồ sơ lô, tài liệu, Jarvis) và `phi.js` (JS). CSS: biến `--phi` trong `jarvis/index.html`, `jarvis-pro/ui/styles.css`.
 - Script mới lấy cỡ chữ, khoảng cách, chia cột 61.8/38.2 từ đây (vd `from phi import split` để chia bề rộng bảng Word), không viết số tùy tiện.
+
+# Tìm mã nguồn mở trước khi tự viết (anh chốt 17/12/2026, mọi phiên)
+For unfamiliar or complex features, research existing open-source projects on GitHub before implementing. Compare their approaches, architecture, licenses, and trade-offs. Choose the most suitable solution for the current project instead of reinventing the wheel.
+- Tính năng lạ/phức tạp: tìm 2–3 dự án GitHub, so cách làm, giấy phép (ưu tiên MIT/Apache/BSD), độ mới, số sao; chọn cái hợp nhất rồi mới viết.
+- Đọc mã trước khi cài/chép; nguồn đáng ngờ thì hỏi anh. Ghi nguồn + giấy phép trong commit/PR.
