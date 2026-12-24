@@ -4596,9 +4596,9 @@
     "semantic_hash": ""
   },
   "TAI-LIEU-KINH-DOANH/bang-gia-dai-ly.py": {
-    "mtime": 1798086360.0745397,
-    "seen": 1798088597.7313564,
-    "ast_hash": "b7ec311a94d20ebde214526d113c2b36",
+    "mtime": 1798090549.4279003,
+    "seen": 1798090894.3194559,
+    "ast_hash": "e1c5967920137cf3f210691d2c05b5c7",
     "semantic_hash": ""
   },
   "jarvis-pro/ui/styles.css": {
@@ -4608,27 +4608,33 @@
     "semantic_hash": ""
   },
   "TAI-LIEU-KINH-DOANH/BANG-GIA-DAI-LY-NOBEN.html": {
-    "mtime": 1798086362.7016401,
-    "seen": 1798088597.7318678,
-    "ast_hash": "1519a449f89a7282428b36f343b23c07",
+    "mtime": 1798090553.2374454,
+    "seen": 1798090894.320088,
+    "ast_hash": "5ccab3ff3017ad90f0e3d62fef6fdd45",
     "semantic_hash": ""
   },
   "TAI-LIEU-KINH-DOANH/BANG-GIA-DAI-LY-NOBEN.pdf": {
-    "mtime": 1798086367.6611674,
-    "seen": 1798088597.7329473,
-    "ast_hash": "7474311f12a81acd32751b4e451656c7",
+    "mtime": 1798090557.4589787,
+    "seen": 1798090894.3235805,
+    "ast_hash": "497ba81001def0f1a2ac56db750c896a",
     "semantic_hash": ""
   },
   "TAI-LIEU-KINH-DOANH/BANG-GIA-DAI-LY-NOBEN.jpg": {
-    "mtime": 1798086366.9284952,
-    "seen": 1798088597.7329473,
-    "ast_hash": "6d2c4b11bfcbf31e71d0bbd1f6803b7d",
+    "mtime": 1798090556.6582882,
+    "seen": 1798090894.3241258,
+    "ast_hash": "fd105e6431190a483a6b22c7d16b0b71",
     "semantic_hash": ""
   },
   "TAI-LIEU-KINH-DOANH/bang-gia-dai-ly.truoc-doi-sp.py": {
     "mtime": 1798086118.3352108,
     "seen": 1798088597.7313564,
     "ast_hash": "afe097c07e390c7cfe61c6b6cc49ac3d",
+    "semantic_hash": ""
+  },
+  "TAI-LIEU-KINH-DOANH/bang-gia-dai-ly.truoc-19sp.py": {
+    "mtime": 1798090529.2908819,
+    "seen": 1798090894.3194559,
+    "ast_hash": "b7ec311a94d20ebde214526d113c2b36",
     "semantic_hash": ""
   }
 }
