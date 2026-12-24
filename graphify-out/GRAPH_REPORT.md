@@ -1,17 +1,17 @@
-# Graph Report - CONG-TY-NOBEN  (2026-12-04)
+# Graph Report - CONG-TY-NOBEN  (2026-12-24)
 
 ## Corpus Check
-- 419 files · ~634,445 words
+- 421 files · ~636,463 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 145 file(s) not represented in the graph (top: .doc 121, .eml 7, (none) 4)
+- Unclassified: 144 file(s) not represented in the graph (top: .doc 121, .eml 7, (none) 4)
 
 ## Summary
-- 2928 nodes · 3442 edges · 458 communities (208 shown, 250 thin omitted)
+- 2932 nodes · 3456 edges · 455 communities (209 shown, 246 thin omitted)
 - Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 209 edges (avg confidence: 0.85)
 - Token cost: 2,877,991 input · 227,330 output
 
 ## Graph Freshness
-- Built from commit: `7fcf6263`
+- Built from commit: `4fdcc984`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -36,7 +36,7 @@
 - Vita Shell.md
 - app.js
 - Thay vỏ chậm.md
-- generate_demo.py
+- _pdf
 - Đại lý Minh Phát.md
 - re
 - build.mjs
@@ -48,7 +48,7 @@
 - KIA C TẠT (MS 02-028279)
 - YUCCA 99 (MS 02-001537)
 - J.A.R.V.I.S. — trợ lý giọng nói riêng
-- BEN COPPER 500 (MS 02-001532)
+- NB-BIOPOND (MS 02-000897)
 - Lê Thị Ngân
 - LIVER - MAX (MS 01-001528)
 - 3\. Hạn chế trong việc niêm yết sản phẩm
@@ -75,7 +75,7 @@
 - SORBEST
 - HUFA (MS 01-001522)
 - Bộ luật video ngắn và kiếm tiền: Facebook/Instagram Reels · TikTok · YouTube Shorts
-- IODINE 99 (MS 02-020763)
+- _gmail_body
 - ANTILIV (MS 01-002244)
 - AQUALACTO Q (MS 01-002256)
 - CANCI MILK (MS 01-061772)
@@ -123,7 +123,7 @@
 - Dành cho Nhà bán hàng
 - Dành cho Nhà bán hàng:
 - Dành cho Nhà bán hàng
-- json
+- voice.py
 - thuoc-khong-ke-don-otc.md
 - shop-07-danh-gia-hieu-suat-nha-sang-tao.md
 - Phí Hoa Hồng Nền Tảng được tính như thế nào?
@@ -139,7 +139,7 @@
 - calendar
 - Thức ăn bổ sung
 - U.S. tax requirements for YouTube earnings
-- H
+- inbox
 - shop-23-cap-nhat-chinh-sach-moi-nhat.md
 - Dành cho Nhà bán hàng
 - Dành cho Nhà bán hàng:
@@ -182,6 +182,7 @@
 - Jarvis Agent System Prompt
 - Viec-can-lam.md
 - Understand copyright strikes
+- OXY 99 Product Specification
 - \[QUAN TRỌNG\] CẬP NHẬT VỀ PHÍ DÀNH CHO NGƯỜI BÁN KHÔNG THUỘC SHOPEE MALL TỪ NGÀY 23/05/2026
 - Quy trình đăng ký Shopee Mall
 - CLEAR 12H (MS 02-014385)
@@ -204,6 +205,7 @@
 - Mô tả hoặc tuyên bố phóng đại
 - Fake engagement policy
 - Lê Văn Khánh
+- sys
 - Luật Thương mại điện tử 122/2025/QH15 (10/12/2025, hiệu lực 01/7/2026) + Nghị định 248/2026/NĐ-CP (30/6/2026, hiệu lực 01/7/2026)
 - Cung cấp chứng từ để xét duyệt tham gia Shopee Mall hoặc Livestream
 - Danh sách các sản phẩm bị cấm bán trên Shopee
@@ -221,7 +223,6 @@
 - Fair use on YouTube
 - Apply to be a source in YouTube health features
 - Music eligibility for YouTube Shorts
-- PRAWNZYME (MS 02-001539)
 - Luật Thú y 2015 — để phân biệt "thuốc thú y" với "sản phẩm xử lý môi trường / thức ăn thủy sản"
 - Gửi hóa chất xử lý ao (cồn, CuSO4, BKC, Glutaraldehyde…) qua bưu chính / chuyển phát
 - \[CẬP NHẬT\] Quy định và hướng dẫn về chứng từ đối với các sản phẩm yêu cầu chứng từ trên Shopee
@@ -238,7 +239,6 @@
 - How Content ID works
 - Determining if your content is "made for kids"
 - Thuế với tiền YouTube của người/công ty ở Việt Nam
-- graphify-merge.py
 - Luật Thủy sản 18/2017/QH14 — văn bản hợp nhất ngày 30/9/2026 (trích các điều về thức ăn thủy sản & sản phẩm xử lý môi trường)
 - Thông tư 67/2025/TT-BNNMT — QCVN 93, 94, 97, 100:2025/BNNMT (thức ăn thủy sản & sản phẩm xử lý môi trường)
 - Phí Cố Định dành cho Người bán thuộc Shopee Mall là gì?
@@ -438,7 +438,6 @@
 - 03-ypp-quoc-gia-ho-tro.md
 - ROVA OTIC (MS 02-020759)
 - SUPER AQUA 80 Label
-- doi_gio
 - Super Din 600 Label
 - Banner "Giá sỉ theo thùng" Noben (Shopee + TikTok Shop)
 - AQUA MICRO Label
@@ -482,13 +481,13 @@
 ## Surprising Connections (you probably didn't know these)
 - `BZT Batch Record Lot 38-210926` --conceptually_related_to--> `BZT (MS 02-001534)`  [INFERRED]
   ho-so-lo/HO-SO-21.09.2026/BO-HO-SO-LO-21.09.2026/PDF/HS BZT 21.09.2026.pdf → ho-so-san-pham/data.json
-- `C MAX 25% Batch Record Lot 47-210926` --conceptually_related_to--> `C MAX 25% (MS 01-002232)`  [INFERRED]
-  ho-so-lo/HO-SO-21.09.2026/BO-HO-SO-LO-21.09.2026/PDF/HSO LÔ C MAX 25% 21.09.2026.pdf → ho-so-san-pham/data.json
 - `IODINE 99 Batch Record Lot 09-210926` --conceptually_related_to--> `IODINE 99 (MS 02-020763)`  [INFERRED]
   ho-so-lo/HO-SO-21.09.2026/6-Moi-lo-1-file/HO-SO-LO-IODINE-99-21.09.2026.pdf → ho-so-san-pham/data.json
-- `BZT – CẮT TẢO` --references--> `BZT (MS 02-001534)`  [INFERRED]
-  TAI-LIEU-KINH-DOANH/CATALOGUE-NOBEN-2026.html → ho-so-san-pham/data.json
 - `PREMIX KHOÁNG` --references--> `Công ty TNHH No Ben (TS790020)`  [EXTRACTED]
+  ho-so-san-pham/index.html → TCCS-7-SAN-PHAM-MOI/PDF/5-F.X-GLUBENCO.pdf
+- `PROZYM` --references--> `Công ty TNHH No Ben (TS790020)`  [EXTRACTED]
+  ho-so-san-pham/index.html → TCCS-7-SAN-PHAM-MOI/PDF/5-F.X-GLUBENCO.pdf
+- `US LACTO` --references--> `Công ty TNHH No Ben (TS790020)`  [EXTRACTED]
   ho-so-san-pham/index.html → TCCS-7-SAN-PHAM-MOI/PDF/5-F.X-GLUBENCO.pdf
 
 ## Import Cycles
@@ -542,11 +541,11 @@
 - **Disinfectant & Water Sanitation Product Line** — noben_sp_02_037651, noben_sp_02_038019, noben_sp_02_039607 [INFERRED 0.90]
 - **Quy trình sản xuất C MAX 25%** — ho_so_lo_hồ_sơ_lô_21092026_pdf_hs_lô_iodin_99_21092026_can_nguyen_lieu, ho_so_lo_hồ_sơ_lô_21_09_2026_pdf_hso_lô_c_max_25_21_09_2026_phối_trộn, ho_so_lo_hồ_sơ_lô_21092026_pdf_hs_lô_iodin_99_21092026_dong_goi_cap_1, ho_so_lo_hồ_sơ_lô_21092026_pdf_hs_lô_iodin_99_21092026_dong_goi_cap_2 [INFERRED 0.90]
 
-## Communities (458 total, 250 thin omitted)
+## Communities (455 total, 246 thin omitted)
 
 ### Community 0 - "build_2109.py"
 Cohesion: 0.06
-Nodes (28): bieu_mau(), cells(), dan_mau_luu(), dan_mau_luu_goc(), fill_rows(), full_width(), lenh_sx(), ptext() (+20 more)
+Nodes (30): bieu_mau(), cells(), dan_mau_luu(), dan_mau_luu_goc(), fill_rows(), full_width(), lenh_sx(), ptext() (+22 more)
 
 ### Community 1 - "PREMIX KHOÁNG (MS 01-001523)"
 Cohesion: 0.18
@@ -558,11 +557,11 @@ Nodes (9): Công ty TNHH No Ben, Sản phẩm F.X PREMIX MILK, TCCS 15:2026/NOBE
 
 ### Community 3 - "Nhóm Chế phẩm sinh học & hóa chất"
 Cohesion: 0.12
-Nodes (17): ROVAZYME Label 1, ROVAZYME Label 2, NO TOXIN Label, Product label for BENMER, Product label 1 for NB-MIX 500 NEW, Product label 2 for NB-MIX 500 NEW, Product label 3 for NB-MIX 500 NEW, Product label for BRONOPOL 99 (+9 more)
+Nodes (18): Product label image for PRO ALGAE (Design 1), Product packaging image for PRO ALGAE (500g), PRO ALGAE Chuyên Gia Xử Lý Đáy Ao (500g), SUPER VIDAL Label, NO TOXIN Label, Product label for BENMER, Product label 1 for NB-MIX 500 NEW, Product label 2 for NB-MIX 500 NEW (+10 more)
 
 ### Community 4 - "agent/data.py"
-Cohesion: 0.07
-Nodes (25): _b64text(), _cfb(), _clean(), _doc(), _docx(), extract(), _f(), _gmail_body() (+17 more)
+Cohesion: 0.09
+Nodes (14): _cfb(), _clean(), _doc(), _docx(), extract(), iter_documents(), _local(), _num() (+6 more)
 
 ### Community 5 - "TAI-LIEU-KINH-DOANH/build.py"
 Cohesion: 0.18
@@ -589,20 +588,20 @@ Cohesion: 0.19
 Nodes (3): colorOf(), Graph, TYPE_COLORS
 
 ### Community 11 - "Tools"
-Cohesion: 0.15
-Nodes (6): inbox(), _card(), injected(), _short(), Tools, norm()
+Cohesion: 0.20
+Nodes (4): _card(), injected(), _short(), Tools
 
 ### Community 12 - "Lê Thị Lan Anh"
 Cohesion: 0.29
 Nodes (12): Cân nguyên liệu, CuSO4.5H2O, Công đoạn: Cân nguyên liệu, Châu Anh Trọng, Lê Thị Lan Anh, Nguyễn Văn Phiến, Công đoạn: Pha chế hoặc chiết rót, Cân nguyên liệu (Weighing) (+4 more)
 
 ### Community 13 - "e2e_google.js"
-Cohesion: 0.08
-Nodes (13): { chromium }, fs, os, path, procs, ROOT, sleep(), { spawn } (+5 more)
+Cohesion: 0.09
+Nodes (12): { chromium }, fs, os, path, procs, ROOT, sleep(), { spawn } (+4 more)
 
 ### Community 14 - "norm"
 Cohesion: 0.13
-Nodes (6): html_links(), read_raw(), title_from(), title_of(), type_of(), Vault
+Nodes (7): html_links(), mode(), read_raw(), norm(), title_of(), type_of(), Vault
 
 ### Community 15 - "Công ty TNHH No Ben (TS790020)"
 Cohesion: 0.06
@@ -624,17 +623,17 @@ Nodes (17): api(), ask(), boot(), chip(), esc(), EXAMPLES, fail(), inspect() (+9
 Cohesion: 0.12
 Nodes (11): Ghi chú 2026-09-01, Ghi chú 2026-10-08, Ghi chú 2026-11-17, Ghi chú 2026-11-21, Đơn hàng, Đại lý Cửu Long, Thay vỏ chậm, Gut Max (+3 more)
 
-### Community 20 - "generate_demo.py"
-Cohesion: 0.42
-Nodes (4): fixtures(), links(), main(), w()
+### Community 20 - "_pdf"
+Cohesion: 0.29
+Nodes (6): _f(), _pdf(), cmap(), _pdf_ops(), dec(), _u16hex()
 
 ### Community 21 - "Đại lý Minh Phát.md"
 Cohesion: 0.14
 Nodes (10): Ghi chú 2026-10-13, Ghi chú 2026-10-24, Ghi chú 2026-11-19, Trại tôm Ba Lan, Đơn hàng, Đơn hàng, Đại lý Minh Phát, Tảo tàn (+2 more)
 
 ### Community 22 - "re"
-Cohesion: 0.29
-Nodes (5): _slug(), write(), apply(), core(), norm()
+Cohesion: 0.18
+Nodes (9): bo_ma(), doi_gio(), f(), ptext(), _slug(), write(), apply(), core() (+1 more)
 
 ### Community 23 - "build.mjs"
 Cohesion: 0.12
@@ -648,21 +647,17 @@ Nodes (8): Gói AI cho SME, Khung chuẩn hóa AI, Ghi chú 2026-09-16, Ghi chú
 Cohesion: 0.14
 Nodes (8): Ghi chú 2026-09-17, Ghi chú 2026-09-27, Ghi chú 2026-11-02, Ghi chú 2026-11-24, HTX Rạch Gốc, Đơn hàng, Đốm trắng, Lumen Oxy
 
-### Community 28 - "main.py"
-Cohesion: 0.15
-Nodes (3): load_env(), b64(), events()
-
 ### Community 30 - "YUCCA 99 (MS 02-001537)"
-Cohesion: 0.25
-Nodes (8): Batch Record 43-210926 (Yucca 99), DK Yucca Liquid, HSO LÔ YUCCA 99 21.09.2026, Nước lọc RO, HSO LÔ YUCCA 99 21.09.2026, YUCCA 99 Batch Record Lot 43-210926, Product label image for YUCCA 99, YUCCA 99 (MS 02-001537)
+Cohesion: 0.14
+Nodes (15): Phối trộn, Batch Record 43-210926 (Yucca 99), DK Yucca Liquid, HS LÔ IODIN 99 21.09.2026, HSO LÔ YUCCA 99 21.09.2026, Lô SX: 09-210926, Nước lọc RO, PVP Iodine (+7 more)
 
 ### Community 31 - "J.A.R.V.I.S. — trợ lý giọng nói riêng"
 Cohesion: 0.17
 Nodes (12): Bản online trên claude.ai, Chi phí, Chạy trong 1 phút, Cách dùng, Công tắc demo: dùng dữ liệu thật, Cấu trúc, Jarvis Pro Readme, Hồ sơ và bộ nhớ (+4 more)
 
-### Community 32 - "BEN COPPER 500 (MS 02-001532)"
-Cohesion: 0.20
-Nodes (10): BZT Batch Record Lot 38-210926, BEN COPPER 500 Batch Record Lot 20-210926, C MAX 25% Batch Record Lot 47-210926, Công đoạn: Phối trộn, IODINE 99 Batch Record Lot 09-210926, Production Orders 21.09.2026, HSO LÔ BEN COPPER 500 21.09.2026, Product label image for BEN COPPER 500 (+2 more)
+### Community 32 - "NB-BIOPOND (MS 02-000897)"
+Cohesion: 0.38
+Nodes (7): AQUA BAC Product Specification, Label artwork for AQUA BAC, Packaging photo for NB-BIOPOND, NB-BIOPOND Product Specification, Product label image for NB-BIOPOND, AQUA BAC (MS 02-000896), NB-BIOPOND (MS 02-000897)
 
 ### Community 33 - "Lê Thị Ngân"
 Cohesion: 0.22
@@ -690,15 +685,15 @@ Nodes (37): 1.1 Giới thiệu, 1.2 Phạm vi, 1\. Tổng quan, 2\. Các định
 
 ### Community 39 - "build-v1-navy.mjs"
 Cohesion: 0.06
-Nodes (65): AR, badge(), BG_HERO, BG_SQ, chips(), { chromium }, cut(), data (+57 more)
+Nodes (66): { chromium }, AR, badge(), BG_HERO, BG_SQ, chips(), { chromium }, cut() (+58 more)
 
 ### Community 40 - "Cập nhật Chính sách tháng 2/2025"
 Cohesion: 0.06
 Nodes (33): **Chương trình Tiếp thị liên kết TikTok Shop thông qua chia sẻ liên kết**, \[Cập nhật bài viết\] Chính sách nội dung của TikTok Shop, \[Cập nhật bài viết\] Tìm hiểu cách tránh vi phạm chính sách về Nội dung Quản lý cân nặng, \[Cập nhật bài viết\] Tìm hiểu cách tránh vi phạm về Nội dung không nguyên bản và Nội dung ghi sẵn, **\[Cập nhật chính sách – Hiệu lực từ 3/2025\] Thay đổi Quy trình Xét duyệt Thương hiệu**, Cập nhật Chính sách tháng 10/2024, Cập nhật Chính sách tháng 11/2024, Cập nhật Chính sách tháng 12/2024 (+25 more)
 
 ### Community 41 - "C MAX 25% (MS 01-002232)"
-Cohesion: 0.17
-Nodes (12): Xem thử 1 bộ C MAX 25% (PDF), ASCORBIC ACID (Vitamin C), TCCS: 32:2017/NOBEN, HSO LÔ C MAX 25% 21.09.2026, build.py, data.json, Index HTML Product Catalog, Product Label Image for Aqua C 30% (+4 more)
+Cohesion: 0.10
+Nodes (22): BZT Batch Record Lot 38-210926, BEN COPPER 500 Batch Record Lot 20-210926, C MAX 25% Batch Record Lot 47-210926, Xem thử 1 bộ C MAX 25% (PDF), ASCORBIC ACID (Vitamin C), Công đoạn: Phối trộn, TCCS: 32:2017/NOBEN, IODINE 99 Batch Record Lot 09-210926 (+14 more)
 
 ### Community 42 - "**Tính toàn diện và chân thực**"
 Cohesion: 0.06
@@ -713,8 +708,8 @@ Cohesion: 0.07
 Nodes (27): 1.1 Giới thiệu, 1.2 Phạm vi, 1\. Tổng quan, 2\. Các định nghĩa, 3.10 Vật phẩm của Chính phủ và Quân đội, 3.11 Tiền xu, Tiền mặt, Thẻ quà tặng và Sản phẩm tài chính, 3.12 Sản phẩm tạo điều kiện cho hoạt động bất hợp pháp hoặc hành vi không trung thực, **3.13 Thuốc và Thiết bị Y tế** (+19 more)
 
 ### Community 45 - "BZT (MS 02-001534)"
-Cohesion: 0.43
-Nodes (8): HS BZT 21.09.2026, BZT Waste Digester (Mã tiếp nhận: 02-001534), Product label image for BZT (Design 1), BZT Digester Waste Water 500g, Product label image for BZT (500g), BZT Vi Sinh Xử Lý Đáy 227g, Product label image for BZT (227g), BZT (MS 02-001534)
+Cohesion: 0.36
+Nodes (9): HS BZT 21.09.2026, BZT Waste Digester (Mã tiếp nhận: 02-001534), Product label image for BZT (Design 1), BZT Digester Waste Water 500g, Product label image for BZT (500g), BZT Vi Sinh Xử Lý Đáy 227g, Product label image for BZT (227g), BZT (MS 02-001534) (+1 more)
 
 ### Community 46 - "prompt.md"
 Cohesion: 0.33
@@ -768,9 +763,9 @@ Nodes (4): Nhãn sản phẩm HUFA (01-001522_1.jpg), Sản phẩm HUFA Tăng Tr
 Cohesion: 0.07
 Nodes (29): Bảng Giá Noben 2026 (PDF), Catalogue Noben 2026 (HTML), Nhóm Khoáng chất, Nhóm Thức ăn bổ sung, Nhóm Hỗ trợ xử lý bệnh, gây màu nước & diệt ốc, Catalogue Thủy Sản Tím 2026 (HTML), 1. Năm nguyên tắc vàng (áp dụng ở mọi nơi), 2. Bảng quyết định theo sản phẩm (+21 more)
 
-### Community 59 - "IODINE 99 (MS 02-020763)"
-Cohesion: 0.33
-Nodes (7): Phối trộn, HS LÔ IODIN 99 21.09.2026, Lô SX: 09-210926, PVP Iodine, IODINE 99 Label 1, IODINE 99 Label 2, IODINE 99 (MS 02-020763)
+### Community 59 - "_gmail_body"
+Cohesion: 0.29
+Nodes (5): _b64text(), _gmail_body(), walk(), html_text(), title_from()
 
 ### Community 60 - "ANTILIV (MS 01-002244)"
 Cohesion: 0.70
@@ -789,8 +784,8 @@ Cohesion: 0.53
 Nodes (6): F.X ENZYME Product Specification, Label artwork for F.X ENZYME, F.X ENZYME Viet Nga Distributed Edition, Label photo for F.X ENZYME (Viet Nga Distributor), F.X ENZYME (MS 01-061787), F.X ENZYME
 
 ### Community 64 - "Chế phẩm sinh học & Hóa chất"
-Cohesion: 0.06
-Nodes (35): Label artwork for OXY 99, OXY 99 Product Specification, Label artwork for SUPER OXY-02, SUPER OXY-02 Product Specification, Label artwork for SUPER BIOCA, SUPER BIOCA Product Specification, AQUA BAC Product Specification, Label artwork for AQUA BAC (+27 more)
+Cohesion: 0.10
+Nodes (22): Label artwork for SUPER BIOCA, SUPER BIOCA Product Specification, Product label image for BACPOWER, BEN IQ Label, ROVABIO AP Label, SUPER YUCCA Label 1, SUPER YUCCA Label 2, Label design for YUCCA VS ZEO view 1 (+14 more)
 
 ### Community 65 - "YouTube Shorts monetization policies"
 Cohesion: 0.10
@@ -845,8 +840,8 @@ Cohesion: 0.12
 Nodes (15): Accept the new YPP terms, **Am I going to get kicked out of the YouTube Partner Program if I don't sign the updated contracts?**, Changes to the YouTube Partner Program, **Do I need to accept all the contract modules?**, Evolving YouTube Shorts earnings and opportunities, Expanding Premium Lite, Frequently asked questions, **How does this work for channels in a Multi-Channel Network (MCN)?** (+7 more)
 
 ### Community 78 - "Bảng Giá Noben 2026 (Bảng A)"
-Cohesion: 0.20
-Nodes (11): Product label image for PRO ALGAE (Design 1), Product packaging image for PRO ALGAE (500g), PRO ALGAE Chuyên Gia Xử Lý Đáy Ao (500g), SUPER VIDAL Label, PRO ALGAE (MS 02-001533), SUPER VIDAL (MS 02-020756), Bảng Giá Noben 2026 (Bảng A), Bảng Báo Giá 2026 – Noben (B) (+3 more)
+Cohesion: 0.16
+Nodes (15): Product Label Diagram - PRAWNZYME Front and Detail (02-001539), PRAWNZYME Probiotic Product, Product Label Diagram - PRAWNZYME Pouch Packaging (02-001539), PRAWNZYME Pouch Packaging Design, ROVAZYME Label 1, ROVAZYME Label 2, PRAWNZYME (MS 02-001539), ROVAZYME (MS 02-020758) (+7 more)
 
 ### Community 79 - "Shopee Việt Nam — tóm tắt chính sách và áp dụng cho Thủy Sản Tím / Noben"
 Cohesion: 0.13
@@ -936,9 +931,9 @@ Nodes (13): Bạn đã sẵn sàng cho chiến dịch 12.12?, Bạn đã sẵn s
 Cohesion: 0.15
 Nodes (13): **\[Có hiệu lực từ ngày 16 tháng 4\] Người mua có thể kiểm tra đơn hàng Thanh toán khi giao hàng trước khi thanh toán**, **\[Có hiệu lực từ ngày 1 tháng 4\] Star Shop+: Cập nhật quyền lợi cho Nhà quảng cáo Mới**, **\[Có hiệu lực từ ngày 20 tháng 4\] Cập nhật điều kiện tham gia Cộng tác liên kết: Trái cây dễ hỏng**, **Cập nhật về Xếp hạng cửa hàng**, Dành cho Nhà bán hàng, **Hoàn trả từ Người bán đến Người mua: Cần làm gì khi được yêu cầu gửi lại hàng**, **Lý do trả hàng rõ ràng hơn và mở rộng công cụ hoàn tiền một phần**, **Lưu ý về FIFA World Cup 26™** (+5 more)
 
-### Community 107 - "json"
-Cohesion: 0.29
-Nodes (5): available(), listen(), _req(), speak(), VoiceError
+### Community 107 - "voice.py"
+Cohesion: 0.14
+Nodes (8): H, all_facts(), load_prompt(), available(), listen(), _req(), speak(), VoiceError
 
 ### Community 108 - "thuoc-khong-ke-don-otc.md"
 Cohesion: 0.17
@@ -969,8 +964,8 @@ Cohesion: 0.17
 Nodes (11): AI disclosure requirements and examples, Automatic detection of AI content, Disclosing use of GenAI content, Examples of content creators don’t have to disclose, Examples of content creators need to disclose, Examples of GenAI content, How to disclose GenAI content, Label in the expanded description field (+3 more)
 
 ### Community 121 - "calendar"
-Cohesion: 0.12
-Nodes (14): _cached(), calendar(), calendar_file(), _gcal(), fetch(), _gmail_inbox(), fetch(), one() (+6 more)
+Cohesion: 0.24
+Nodes (9): _cached(), calendar(), calendar_file(), _gcal(), fetch(), _gmail_inbox(), fetch(), one() (+1 more)
 
 ### Community 122 - "Thức ăn bổ sung"
 Cohesion: 0.08
@@ -979,6 +974,10 @@ Nodes (27): Nhãn sản phẩm Aqua Biotic (Mã tiếp nhận: 01-001540), Nhãn
 ### Community 123 - "U.S. tax requirements for YouTube earnings"
 Cohesion: 0.18
 Nodes (10): Does this apply to my AdSense earnings aside from YouTube?, FAQs, Submitting tax info to Google, U.S. tax requirements for YouTube earnings, What criteria are you using to determine if I am a U.S.-based creator or not?, What if I don’t earn revenue from viewers in the U.S. on my channel?, What is tax withholding?, What kind of tax reporting documents does Google provide? (+2 more)
+
+### Community 124 - "inbox"
+Cohesion: 0.29
+Nodes (4): google_source(), google_status(), inbox(), inbox_dir()
 
 ### Community 125 - "shop-23-cap-nhat-chinh-sach-moi-nhat.md"
 Cohesion: 0.20
@@ -1112,6 +1111,10 @@ Nodes (8): Age-restricted content, Educational, documentary, scientific, or arti
 Cohesion: 0.22
 Nodes (8): 1 copyright strike:, 2 copyright strikes:, 3 copyright strikes:, Frequently asked questions (FAQ), Get info about a copyright strike, Resolve a copyright strike, Understand copyright strikes, What happens when you get a copyright strike
 
+### Community 167 - "OXY 99 Product Specification"
+Cohesion: 0.50
+Nodes (5): Label artwork for OXY 99, OXY 99 Product Specification, Label artwork for SUPER OXY-02, SUPER OXY-02 Product Specification, OXY 99 (MS 02-000890)
+
 ### Community 168 - "\[QUAN TRỌNG\] CẬP NHẬT VỀ PHÍ DÀNH CHO NGƯỜI BÁN KHÔNG THUỘC SHOPEE MALL TỪ NGÀY 23/05/2026"
 Cohesion: 0.25
 Nodes (7): **1\. PHÍ CỐ ĐỊNH**, **2\. MỞ RỘNG CHƯƠNG TRÌNH ƯU ĐÃI PHÍ CỐ ĐỊNH CHO NGƯỜI BÁN MỚI**, **3\. PHÍ DỊCH VỤ GÓI VOUCHER XTRA**, **4\. CHÍNH SÁCH ĐỒNG TÀI TRỢ MÃ ƯU ĐÃI**, **5\. PHÍ DỊCH VỤ PISHIP - GÓI TIẾT KIỆM VẬN CHUYỂN**, **6\. CHƯƠNG TRÌNH DUY TRÌ HIỂN THỊ**, \[QUAN TRỌNG\] CẬP NHẬT VỀ PHÍ DÀNH CHO NGƯỜI BÁN KHÔNG THUỘC SHOPEE MALL TỪ NGÀY 23/05/2026
@@ -1184,6 +1187,10 @@ Nodes (6): Examples, Fake engagement policy, How engagement is measured, If you'
 Cohesion: 0.29
 Nodes (7): TCCS 12:2026/NOBEN - F.X LIVER SUPPORT, Sản phẩm F.X LIVER SUPPORT, TCCS 10:2026/NOBEN - F.X GARLIC, Sản phẩm F.X GARLIC, TCCS 11:2026/NOBEN - F.X GROW, Sản phẩm F.X GROW, Lê Văn Khánh
 
+### Community 190 - "sys"
+Cohesion: 0.09
+Nodes (3): Graphify Workflow Rules, anh(), dong()
+
 ### Community 191 - "Luật Thương mại điện tử 122/2025/QH15 (10/12/2025, hiệu lực 01/7/2026) + Nghị định 248/2026/NĐ-CP (30/6/2026, hiệu lực 01/7/2026)"
 Cohesion: 0.33
 Nodes (5): Luật Thương mại điện tử 122/2025/QH15 (10/12/2025, hiệu lực 01/7/2026) + Nghị định 248/2026/NĐ-CP (30/6/2026, hiệu lực 01/7/2026), Người bán (Noben/Tím trên Shopee, TikTok Shop, Facebook…), Người livestream bán hàng — Điều 24 (KOL, KOC, nhân viên, chủ shop tự live), Tiếp thị liên kết (affiliate), Xử phạt
@@ -1251,10 +1258,6 @@ Nodes (5): Apply to be a source in YouTube health features, For the UK, How to a
 ### Community 207 - "Music eligibility for YouTube Shorts"
 Cohesion: 0.33
 Nodes (5): Art tracks/Sound recording assets, How to report abuse, Music eligibility for three-minute Shorts, Music eligibility for YouTube Shorts, Music videos
-
-### Community 208 - "PRAWNZYME (MS 02-001539)"
-Cohesion: 0.70
-Nodes (5): Product Label Diagram - PRAWNZYME Front and Detail (02-001539), PRAWNZYME Probiotic Product, Product Label Diagram - PRAWNZYME Pouch Packaging (02-001539), PRAWNZYME Pouch Packaging Design, PRAWNZYME (MS 02-001539)
 
 ### Community 209 - "Luật Thú y 2015 — để phân biệt "thuốc thú y" với "sản phẩm xử lý môi trường / thức ăn thủy sản""
 Cohesion: 0.40
@@ -1383,23 +1386,23 @@ Nodes (3): Label design for AQUA YUCCA view 1, Label design for AQUA YUCCA view 
 ## Knowledge Gaps
 - **272 isolated node(s):** `Công ty TNHH Quốc Tế Probiotic`, `DOWN MAX`, `MIRAL N8`, `TĂNG KIỀM`, `VITA C TẠT` (+267 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1934 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **250 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **246 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Công ty TNHH No Ben (TS790020)` connect `Công ty TNHH No Ben (TS790020)` to `PREMIX KHOÁNG (MS 01-001523)`, `LIVER - MAX (MS 01-001528)`, `Bộ luật video ngắn và kiếm tiền: Facebook/Instagram Reels · TikTok · YouTube Shorts`, `PROZYM`, `US LACTO (MS 01-002236)`, `AMIN CARE (MS 01-001525)`, `PRO AQ (MS 01-028280)`, `PREMIX ORA`, `Bảng Giá Noben 2026 (Bảng A)`, `VITA C TAT NEW (MS 02-037656)`, `Beta 1.3-1.6 Glucan / Ben Glucan Plus`, `NB-HELVIROL-B12 (MS 01-001550)`, `SORBEST`, `HUFA (MS 01-001522)`, `Thức ăn bổ sung`, `Lê Văn Khánh`?**
-  _High betweenness centrality (0.007) - this node is a cross-community bridge._
+  _High betweenness centrality (0.005) - this node is a cross-community bridge._
 - **What connects `Công ty TNHH Quốc Tế Probiotic`, `DOWN MAX`, `MIRAL N8` to the rest of the system?**
   _272 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `build_2109.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.05859969558599695 - nodes in this community are weakly interconnected._
-- **Why does `Nhóm Chế phẩm sinh học & hóa chất` connect `Nhóm Chế phẩm sinh học & hóa chất` to `EDTA 99 (MS 02-002251)`, `BZT (MS 02-001534)`, `Bảng Giá Noben 2026 (Bảng A)`, `PRAWNZYME (MS 02-001539)`, `Bộ luật video ngắn và kiếm tiền: Facebook/Instagram Reels · TikTok · YouTube Shorts`, `IODINE 99 (MS 02-020763)`, `YUCCA 99 (MS 02-001537)`?**
+  _Cohesion score 0.058385093167701865 - nodes in this community are weakly interconnected._
+- **Why does `Catalogue Noben 2026 (HTML)` connect `Bộ luật video ngắn và kiếm tiền: Facebook/Instagram Reels · TikTok · YouTube Shorts` to `Nhóm Chế phẩm sinh học & hóa chất`, `Công ty TNHH No Ben (TS790020)`?**
   _High betweenness centrality (0.004) - this node is a cross-community bridge._
 - **Should `Nhóm Chế phẩm sinh học & hóa chất` be split into smaller, more focused modules?**
   _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
-- **Why does `Catalogue Noben 2026 (HTML)` connect `Bộ luật video ngắn và kiếm tiền: Facebook/Instagram Reels · TikTok · YouTube Shorts` to `Nhóm Chế phẩm sinh học & hóa chất`, `Công ty TNHH No Ben (TS790020)`?**
-  _High betweenness centrality (0.003) - this node is a cross-community bridge._
+- **Why does `Thức ăn bổ sung` connect `Thức ăn bổ sung` to `PREMIX KHOÁNG (MS 01-001523)`, `LIVER - MAX (MS 01-001528)`, `HEPALIVER-FS (MS 01-002233)`, `Công ty TNHH No Ben (TS790020)`, `NB-HELVIROL-B12 (MS 01-001550)`, `HUFA (MS 01-001522)`, `AQUALACTO Q (MS 01-002256)`?**
+  _High betweenness centrality (0.002) - this node is a cross-community bridge._
 
 ### Low-confidence Hints
 _AMBIGUOUS edges — the extractor was unsure. Verify before acting on these._
