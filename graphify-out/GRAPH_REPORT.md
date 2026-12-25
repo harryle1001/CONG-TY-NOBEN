@@ -1,7 +1,7 @@
 # Graph Report - CONG-TY-NOBEN  (2026-12-25)
 
 ## Corpus Check
-- 423 files · ~638,053 words
+- 423 files · ~638,104 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 144 file(s) not represented in the graph (top: .doc 121, .eml 7, (none) 4)
 
@@ -11,7 +11,7 @@
 - Token cost: 2,877,991 input · 227,330 output
 
 ## Graph Freshness
-- Built from commit: `711dda7f`
+- Built from commit: `82fa0057`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -1393,17 +1393,17 @@ Nodes (3): Label design for AQUA YUCCA view 1, Label design for AQUA YUCCA view 
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Công ty TNHH No Ben (TS790020)` connect `Công ty TNHH No Ben (TS790020)` to `PREMIX KHOÁNG (MS 01-001523)`, `LIVER - MAX (MS 01-001528)`, `Bộ luật video ngắn và kiếm tiền: Facebook/Instagram Reels · TikTok · YouTube Shorts`, `PROZYM`, `US LACTO (MS 01-002236)`, `AMIN CARE (MS 01-001525)`, `PRO AQ (MS 01-028280)`, `PREMIX ORA`, `Bảng Giá Noben 2026 (Bảng A)`, `VITA C TAT NEW (MS 02-037656)`, `Beta 1.3-1.6 Glucan / Ben Glucan Plus`, `NB-HELVIROL-B12 (MS 01-001550)`, `SORBEST`, `HUFA (MS 01-001522)`, `Thức ăn bổ sung`, `Lê Văn Khánh`?**
-  _High betweenness centrality (0.011) - this node is a cross-community bridge._
+  _High betweenness centrality (0.009) - this node is a cross-community bridge._
 - **What connects `Công ty TNHH Quốc Tế Probiotic`, `DOWN MAX`, `MIRAL N8` to the rest of the system?**
   _272 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `build_2109.py` be split into smaller, more focused modules?**
   _Cohesion score 0.057971014492753624 - nodes in this community are weakly interconnected._
-- **Why does `Catalogue Noben 2026 (HTML)` connect `Bộ luật video ngắn và kiếm tiền: Facebook/Instagram Reels · TikTok · YouTube Shorts` to `Nhóm Chế phẩm sinh học & hóa chất`, `Công ty TNHH No Ben (TS790020)`?**
-  _High betweenness centrality (0.007) - this node is a cross-community bridge._
-- **Should `Nhóm Chế phẩm sinh học & hóa chất` be split into smaller, more focused modules?**
-  _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
 - **Why does `Nhóm Chế phẩm sinh học & hóa chất` connect `Nhóm Chế phẩm sinh học & hóa chất` to `EDTA 99 (MS 02-002251)`, `IODINE 99 (MS 02-020763)`, `BZT (MS 02-001534)`, `Bảng Giá Noben 2026 (Bảng A)`, `PRAWNZYME (MS 02-001539)`, `Bộ luật video ngắn và kiếm tiền: Facebook/Instagram Reels · TikTok · YouTube Shorts`, `YUCCA 99 (MS 02-001537)`?**
   _High betweenness centrality (0.006) - this node is a cross-community bridge._
+- **Should `Nhóm Chế phẩm sinh học & hóa chất` be split into smaller, more focused modules?**
+  _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
+- **Why does `Catalogue Noben 2026 (HTML)` connect `Bộ luật video ngắn và kiếm tiền: Facebook/Instagram Reels · TikTok · YouTube Shorts` to `Nhóm Chế phẩm sinh học & hóa chất`, `Công ty TNHH No Ben (TS790020)`?**
+  _High betweenness centrality (0.005) - this node is a cross-community bridge._
 
 ### Low-confidence Hints
 _AMBIGUOUS edges — the extractor was unsure. Verify before acting on these._
