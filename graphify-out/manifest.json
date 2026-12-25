@@ -4636,5 +4636,29 @@
     "seen": 1798090894.3194559,
     "ast_hash": "b7ec311a94d20ebde214526d113c2b36",
     "semantic_hash": ""
+  },
+  "TAI-LIEU-KINH-DOANH/bang-gia-trai-nuoi.py": {
+    "mtime": 1798213191.6016605,
+    "seen": 1798214619.152481,
+    "ast_hash": "4d2252e191208fc6060e9969b40aec3b",
+    "semantic_hash": ""
+  },
+  "TAI-LIEU-KINH-DOANH/BANG-GIA-TRAI-NUOI-NOBEN.html": {
+    "mtime": 1798213193.902861,
+    "seen": 1798214619.152481,
+    "ast_hash": "36c058fc6219ff0055dc5dec9c567d4a",
+    "semantic_hash": ""
+  },
+  "TAI-LIEU-KINH-DOANH/BANG-GIA-TRAI-NUOI-NOBEN.pdf": {
+    "mtime": 1798213197.554427,
+    "seen": 1798214619.1540105,
+    "ast_hash": "024a6bd93d98229f2fcb52224437f542",
+    "semantic_hash": ""
+  },
+  "TAI-LIEU-KINH-DOANH/BANG-GIA-TRAI-NUOI-NOBEN.jpg": {
+    "mtime": 1798213196.8868515,
+    "seen": 1798214619.1545234,
+    "ast_hash": "0de232d452837bb6c02bf5a81dc8f935",
+    "semantic_hash": ""
   }
 }
