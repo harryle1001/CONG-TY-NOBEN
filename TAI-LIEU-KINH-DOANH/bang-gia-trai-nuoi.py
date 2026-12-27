@@ -19,7 +19,7 @@ SP = {
  'VHGLUBENCOPRO': ('VH-GLUBENCO PRO', 'Làm sạch nguồn nước ao nuôi', 'Chai 1 lít', 20),
  'BENIQ': ('BEN IQ', 'Xử lý nguồn nước ao nuôi tôm, cá', 'Chai 1 lít', 20),
  'DEZOO': ('DE-ZOO', 'Hỗ trợ giảm tảo, ổn định màu nước', 'Chai 1 lít', 20),
- 'PROALGANEW': ('PRO ALGA NEW', 'Hỗ trợ giảm tảo, ổn định màu nước', 'Gói 227 g', 30),
+ 'PROALGANEW': ('PRO ALGA NEW', 'Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi', 'Gói 227 g', 30),
  'EDTA99': ('EDTA 99', 'Làm trong nước, giảm kim loại nặng', 'Gói 3 kg', 10),
  'BACPOWER': ('BACPOWER', 'Vi sinh làm sạch đáy ao', 'Gói 227 g', 30),
  'PRAWNZYME': ('PRAWNZYME', 'Vi sinh xử lý đáy ao, giảm khí độc', 'Gói 227 g', 30),
